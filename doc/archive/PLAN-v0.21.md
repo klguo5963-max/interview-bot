@@ -155,7 +155,7 @@ App.vue 新增 `viewingRoadmap` ref 和 `toggleRoadmap()` 函数，条件渲染 
 
 ### 回归验证
 ```bash
-cd /mnt/d/myproject/99-interview-bot/frontend && npm run build
+cd ./frontend && npm run build
 curl -s http://localhost:8000/api/health
 ```
 预期：构建通过，服务健康

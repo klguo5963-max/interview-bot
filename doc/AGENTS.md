@@ -7,7 +7,7 @@ AI 面试助手（99-interview-bot）— LLM 驱动的模拟面试与评估系�
 ## 开发环境
 
 ```bash
-cd /mnt/d/myproject/99-interview-bot
+cd .
 .venv/bin/python3.11 -m uvicorn api.app:app --host 0.0.0.0 --port 8000
 ```
 
@@ -39,7 +39,7 @@ cd frontend && node ./node_modules/.bin/vite --host 0.0.0.0
 cd frontend && node ./node_modules/.bin/vite build
 
 # 后端全链路验证
-cd /mnt/d/myproject/99-interview-bot
+cd .
 PYTHONPATH=$PWD .venv/bin/python3.11 scripts/test_backend.py
 
 # 服务地址
