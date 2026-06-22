@@ -1,0 +1,8 @@
+{
+  "base_url": "https://api.deepseek.com/v1",
+  "api_key": "YOUR_DEEPSEEK_API_KEY",
+  "default_model": "deepseek-v4-pro",
+  "fallback_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "fallback_api_key": "YOUR_QWEN_API_KEY",
+  "fallback_model": "qwen-max"
+}
